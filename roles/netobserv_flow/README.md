@@ -1,6 +1,6 @@
 <!-- BEGIN_ANSIBLE_DOCS -->
 # Ansible Role: elastiflow.netobserv.netobserv_flow
-Version: 0.8.1
+Version: 0.8.2
 NetObserv Flow role for ElastiFlow - installs and configures the flow collector.
 
 ## Requirements

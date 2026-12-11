@@ -1,6 +1,6 @@
 <!-- BEGIN_ANSIBLE_DOCS -->
 # Ansible Role: elastiflow.netobserv._collector_install
-Version: 0.8.1
+Version: 0.8.2
 Meta role for Elastiflow packages installation
 
 ## Requirements

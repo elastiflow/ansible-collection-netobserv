@@ -1,6 +1,6 @@
 <!-- BEGIN_ANSIBLE_DOCS -->
 # Ansible Role: elastiflow.netobserv.elasticsearch_simple
-Version: 0.8.1
+Version: 0.8.2
 Ansible collection for ElastiFlow NetObserv roles and playbooks.
 
 ## Requirements
