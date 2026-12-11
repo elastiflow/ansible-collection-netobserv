@@ -1,3 +1,13 @@
+## [v0.8.2] - 2026-12-11
+
+### Bug Fixes
+
+- Bump netobserv flow default to 7.27.4 (#69)
+
+[v0.8.1..v0.8.2](https://github.com/elastiflow/ansible-collection-netobserv/compare/v0.8.1...v0.8.2)
+
+
+
 ## [v0.8.1] - 2026-11-23
 
 ### Bug Fixes
